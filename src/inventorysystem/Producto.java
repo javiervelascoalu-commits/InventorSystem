@@ -17,5 +17,9 @@ public class Producto {
         this.nombre = nombre;
         this.precio = precio;
     }
+    
+    private void ConsultarStock() {
+        
+    }
 
 }
